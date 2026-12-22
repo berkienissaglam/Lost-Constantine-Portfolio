@@ -1,0 +1,23 @@
+{
+  "type": "object", "additionalProperties": false,
+  "properties": {
+    "groups": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "properties": {
+          "pin_type": {"type":"string","enum":["HERO PIN","PRODUCT CAROUSEL","STORY CAROUSEL"]},
+          "title": {"type":"string"}, "description": {"type":"string"},
+          "evidence": {"type":"array","items":{"type":"string"}},
+          "alt_text": {"type":"array","items":{
+            "type":"object","additionalProperties":false,
+            "properties":{"filename":{"type":"string"},"text":{"type":"string"}},
+            "required":["filename","text"]
+          }}
+        },
+        "required":["pin_type","title","description","evidence","alt_text"]
+      }
+    }
+  },
+  "required":["groups"]
+}

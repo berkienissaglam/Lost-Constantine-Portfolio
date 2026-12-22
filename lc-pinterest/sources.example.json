@@ -1,0 +1,8 @@
+{
+  "total_output": "./sandbox/LC TOTAL OUTPUT",
+  "listing_output": "./sandbox/LC listing output",
+  "identity_registry": "./sandbox/names.json",
+  "identity_database": "./sandbox/identity.sqlite3",
+  "original_input": "./sandbox/LC INPUT",
+  "destination": "./sandbox/pins"
+}
